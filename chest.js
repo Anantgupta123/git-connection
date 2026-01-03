@@ -19,3 +19,7 @@ function add(a,b){
 }
 
 add(10,30)
+
+let order = ["Apple","banana","nanr"]
+
+console.log(order[0])
